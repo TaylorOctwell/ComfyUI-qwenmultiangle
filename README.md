@@ -249,3 +249,11 @@ The original project was inspired by:
 ## License
 
 MIT
+
+
+## ⏳ Maintenance
+This is a personal spare-time project.
+Response latency may be long. Critical bugs get priority.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
